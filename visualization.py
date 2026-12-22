@@ -111,8 +111,7 @@ def generate_chart(records, number, item=None, folder=REPORT_FOLDER + "/charts",
         raise ValueError("Install NumPy and Matplotlib with python -m pip install -r requirements.txt.")
     draw_chart(plt, records, number, item)
     plt.tight_layout()
-    prefix = "practice-" if records.practice else ""
-    path = folder + "/" + prefix + "chart-" + str(number) + ".png"
+    path = folder + "/chart-" + str(number) + ".png"
     plt.savefig(path, dpi=150)
     if show:
         plt.show()

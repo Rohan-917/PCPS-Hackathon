@@ -147,10 +147,9 @@ def replay(records, table, values):
         operations[table](records, row)
 
 
-def load(folder, practice=False):
+def load(folder):
     """Load and verify every file before making a dataset available."""
     records = Records()
-    records.practice = practice
     store = FileStore(folder)
     creators = {
         "donors": add_donor, "campaigns": add_campaign,
@@ -188,6 +187,5 @@ def load(folder, practice=False):
                 replay(records, table, row)
     except (OSError, ValueError) as error:
         raise ValueError(location + ": " + str(error))
-    if not practice:
-        records.save = store.persist
+    records.save = store.persist
     return records, store

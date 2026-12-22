@@ -32,10 +32,11 @@ def choose(title, options, back="Back"):
     print("=" * len(title))
     for index in range(len(options)):
         print(str(index + 1) + ". " + options[index])
-    print("0. " + back)
+    if back is not None:
+        print("0. " + back)
     while True:
         entry = input("Choice: ").strip()
-        if entry == "0":
+        if back is not None and entry == "0":
             return 0
         for number in range(1, len(options) + 1):
             if entry == str(number):
@@ -465,7 +466,7 @@ def reports_menu(records):
             sections = make_report(records, name, identifier)
             print(report_text(sections))
             if input("Export as text and CSV? (y/N): ").strip().lower() == "y":
-                stem = ("practice-" if records.practice else "") + name
+                stem = name
                 if identifier:
                     stem += "-" + identifier
                 for path in export_report(sections, stem):
@@ -474,20 +475,15 @@ def reports_menu(records):
             print("Could not complete report. " + str(error))
 
 
-def verify_save(records, store):
-    """Confirm automatic saving or explain practice-session persistence."""
-    if records.practice:
-        print("Practice changes are kept until you exit. Original sample files are preserved.")
-    else:
-        store.verify_all()
-        print("All changes are saved.")
+def verify_save(store):
+    """Confirm that all changes have been saved."""
+    store.verify_all()
+    print("All changes are saved.")
 
 
 def main_menu(records, store):
     """Run the numbered console application for a loaded dataset."""
     title = "DONATEWISE - Charity and Volunteer Management"
-    if records.practice:
-        title += " (practice)"
     menu(title, [
         ("Donor management", lambda: masters_menu(records, "donors")),
         ("Campaign management", lambda: masters_menu(records, "campaigns")),
@@ -500,5 +496,5 @@ def main_menu(records, store):
         ("Volunteer assignments and hours", lambda: service_menu(records)),
         ("Campaign and donation analytics", lambda: analytics_menu(records)),
         ("Generate reports", lambda: reports_menu(records)),
-        ("Save data", lambda: verify_save(records, store)),
+        ("Save data", lambda: verify_save(store)),
     ], "Exit")

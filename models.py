@@ -11,7 +11,6 @@ class Records:
         self.masters = {}
         self.transactions = {}
         self.save = None
-        self.practice = False
         for table in MASTERS:
             self.masters[table] = {}
         for table in TRANSACTIONS:

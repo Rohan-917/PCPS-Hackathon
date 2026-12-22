@@ -41,5 +41,4 @@ REFERENCE_FIELDS = {
     "beneficiaries": "beneficiary_id",
 }
 DATA_FOLDER = "data"
-SAMPLE_FOLDER = "sample_data"
 REPORT_FOLDER = "reports"

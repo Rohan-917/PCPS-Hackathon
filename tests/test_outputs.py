@@ -32,7 +32,7 @@ def test_all_receipt_types():
                                       ("distributions", "DST01", "40 pieces of books")):
         row = find_receipt(records, table, identifier)
         text = receipt_text(records, table, row)
-        assert identifier in text and phrase in text and "Practice dataset" in text
+        assert identifier in text and phrase in text and "Application-generated record" in text
         assert read_text(write_receipt(records, table, row, "tests/work")) == text
 
 

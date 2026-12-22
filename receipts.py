@@ -9,8 +9,6 @@ def receipt_text(records, table, row):
     campaign = records.masters["campaigns"][row["campaign_id"]]
     heading = "DISTRIBUTION RECEIPT" if table == "distributions" else "DONATION ACKNOWLEDGEMENT"
     lines = ["DONATEWISE", heading, "Application-generated record", ""]
-    if records.practice:
-        lines.append("Practice dataset")
     if table == "distributions":
         person = records.masters["beneficiaries"][row["beneficiary_id"]]
         volunteer = records.masters["volunteers"][row["volunteer_id"]]
@@ -55,8 +53,7 @@ def receipt_id_field(table):
 def write_receipt(records, table, row, folder=REPORT_FOLDER + "/receipts"):
     """Save a receipt and return its relative filename."""
     field = receipt_id_field(table)
-    prefix = "practice-" if records.practice else ""
-    path = folder + "/" + prefix + table + "-" + row[field] + ".txt"
+    path = folder + "/" + table + "-" + row[field] + ".txt"
     with open(path, "w", encoding="utf-8") as file:
         file.write(receipt_text(records, table, row))
     return path

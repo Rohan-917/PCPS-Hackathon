@@ -1,11 +1,14 @@
 """Shared test data and basic assertion helpers."""
 
+from constants import DATA_FOLDER
 from storage import load
 
 
 def sample():
-    """Open a fresh in-memory copy of the fictional dataset."""
-    return load("sample_data", practice=True)[0]
+    """Read seeded records without saving test changes to the database."""
+    records, store = load(DATA_FOLDER)
+    records.save = None
+    return records
 
 
 def expect_invalid(operation, message):

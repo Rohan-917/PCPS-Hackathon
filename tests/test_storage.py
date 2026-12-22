@@ -1,6 +1,6 @@
 """Isolated file I/O and saved data consistency tests."""
 
-from constants import MASTERS
+from constants import DATA_FOLDER, MASTERS
 from donations import record_donation
 from donors import add_donor
 from storage import load, read_text
@@ -16,11 +16,11 @@ def write_file(name, contents):
 
 
 def seed_files():
-    """Reset isolated test files using the immutable sample dataset."""
+    """Reset isolated test files from the seeded database in a clean checkout."""
     for table in MASTERS:
         name = table + ".csv"
-        write_file(name, read_text("sample_data/" + name))
-    write_file("transactions.json", read_text("sample_data/transactions.json"))
+        write_file(name, read_text(DATA_FOLDER + "/" + name))
+    write_file("transactions.json", read_text(DATA_FOLDER + "/transactions.json"))
 
 
 def test_csv_json_save_and_load_after_restart():

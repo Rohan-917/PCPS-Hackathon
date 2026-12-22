@@ -25,3 +25,13 @@ The Windows terminal preview misrendered a decorative dash, so the console title
 ## Remaining limitations
 
 The local store assumes one running writer and uses basic file writes with best-effort recovery. Verification covered valid startup, isolated round trips, malformed records and preservation on a refused write. It did not simulate a process or operating-system crash during a write. The automated suite checks PNG exports without a display. The Matplotlib window shown by the interactive IDLE menu remains unverified.
+
+## Single database update (2026-12-22)
+
+The original results above describe the earlier two-mode version. The startup menu now offers only 1. Open Database and 2. Exit, and the fictional seed records are stored directly in data/.
+
+- All 38 existing test functions passed when invoked directly in a disposable checkout with Python 3.12.16, NumPy 2.3.5 and Matplotlib 3.10.8 (Agg backend). Pytest was not installed in this verification environment, so this was a direct assertion-based run rather than a Pytest invocation.
+- All three Doctest examples passed.
+- Scripted launch checks confirmed that option 2 exits, invalid option 0 is rejected, and option 1 loads the seeded database. Inside the application, Save data verified the persisted files and option 0 exited.
+- Storage tests use tests/work; in-memory tests do not save changes to data/. Run the suite against a clean checkout of the original seeded database.
+- The graphical IDLE window was not re-tested in this environment.

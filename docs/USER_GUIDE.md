@@ -2,7 +2,7 @@
 
 ## Open a session
 
-Open **main.py** in Python IDLE and press **F5**. Choose **1** for your local records or **2** to work with fictional records. Choose **0** in a submenu to return, or **0** from the main menu to finish. Most failed operations tell you which value to correct and let you choose the action again.
+Open **main.py** in Python IDLE and press **F5**. Choose **1. Open Database** to open the prepopulated local database or **2. Exit** to quit. Choose **0** in a submenu to return, or **0** from the main menu to finish. Most failed operations tell you which value to correct and let you choose the action again.
 
 Enter dates as **YYYY-MM-DD**. Use letters, digits, hyphens and underscores for IDs. Staff enter master IDs when registering records. During transactions, press Enter at the ID prompt to generate an ID, or enter your own. IDs are displayed in uppercase. Enter monetary amounts as rupees, for example **250.50**. Enter positive whole quantities and choose a unit. An edit keeps each current field when you press Enter at its prompt.
 
@@ -31,8 +31,8 @@ Use **10 Campaign and donation analytics** for totals, rankings, achievement, re
 
 Use **11 Generate reports** to view donor history, beneficiary deliveries, campaign progress, inventory, open requests, volunteer participation or overall totals. Selected reports prompt for an ID. Enter **y** to export the displayed report as text and CSV. Receipt text files are under **reports/receipts**. Report exports are under **reports/exports**.
 
-Local mode automatically writes each accepted change. **12 Save data** checks that the current files still match those saved by the session. If a file is missing, changed outside the program or invalid, read the displayed location and restore or correct the file with the program closed. A fresh installation includes empty masters with CSV headers and an empty JSON ledger with all required sections.
+The database automatically writes each accepted change. **12 Save data** checks that the current files still match those saved by the session. If a file is missing, changed outside the program or invalid, read the displayed location and restore or correct the file with the program closed. A fresh installation includes the fictional demonstration records in the persistent CSV and JSON database.
 
 ## Try a short demonstration
 
-Open practice mode. Review **C01** in campaign progress. Open **REQ02** to see a partially fulfilled request. In **Resource distribution**, enter **B02**, **C01**, **REQ02**, **books**, **60**, **pieces**, **2026-06-20** and **V01**, leaving the distribution ID blank for automatic numbering. Confirm with **y**. The remaining request becomes zero, the stock is reduced and a practice receipt is generated. Try the overall report and the monthly donation chart before exiting.
+Choose **1. Open Database** in a fresh checkout with the original seeded records. Changes made during this demonstration are saved permanently. Review **C01** in campaign progress. Open **REQ02** to see a partially fulfilled request. In **Resource distribution**, enter **B02**, **C01**, **REQ02**, **books**, **60**, **pieces**, **2026-06-20** and **V01**, leaving the distribution ID blank for automatic numbering. Confirm with **y**. The remaining request becomes zero, the stock is reduced and a receipt is generated. Try the overall report and the monthly donation chart before exiting.
