@@ -1,0 +1,16 @@
+donor_id,name,contact_number,email,donor_category
+D01,Cedar Atlas Trust,0000000001,donor01@example.org,Organization
+D02,Anaya Crest,0000000002,donor02@example.org,Individual
+D03,Blue Finch Cooperative,0000000003,donor03@example.org,Corporate
+D04,Dev Aranya,0000000004,donor04@example.org,Organization
+D05,Harbor Loom Studio,0000000005,donor05@example.org,Individual
+D06,Kiran Vale,0000000006,donor06@example.org,Corporate
+D07,Mira Fielding,0000000007,donor07@example.org,Organization
+D08,Northwind Workshop,0000000008,donor08@example.org,Individual
+D09,Tara Rowan,0000000009,donor09@example.org,Corporate
+D10,Aster Quartz Trust,0000000010,donor10@example.org,Organization
+D11,Ishaan Grove,0000000011,donor11@example.org,Individual
+D12,Saffron Birch Studio,0000000012,donor12@example.org,Corporate
+D13,Neel Cedar,0000000013,donor13@example.org,Organization
+D14,Paper Lantern Circle,0000000014,donor14@example.org,Individual
+D15,Reva Marigold,0000000015,donor15@example.org,Corporate

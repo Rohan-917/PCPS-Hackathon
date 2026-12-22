@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+tests/work/*
+!tests/work/.gitkeep
+reports/charts/*
+!reports/charts/.gitkeep
+reports/receipts/*
+!reports/receipts/.gitkeep
+reports/exports/*
+!reports/exports/.gitkeep

@@ -1,0 +1,966 @@
+{
+  "monetary_donations": [
+    {
+      "donation_id": "MD01",
+      "donor_id": "D01",
+      "campaign_id": "C01",
+      "amount": 90050,
+      "date": "2026-01-07",
+      "payment_mode": "Cash"
+    },
+    {
+      "donation_id": "MD02",
+      "donor_id": "D02",
+      "campaign_id": "C01",
+      "amount": 109050,
+      "date": "2026-02-07",
+      "payment_mode": "UPI"
+    },
+    {
+      "donation_id": "MD03",
+      "donor_id": "D03",
+      "campaign_id": "C01",
+      "amount": 128050,
+      "date": "2026-03-07",
+      "payment_mode": "Bank Transfer"
+    },
+    {
+      "donation_id": "MD04",
+      "donor_id": "D04",
+      "campaign_id": "C01",
+      "amount": 147050,
+      "date": "2026-04-07",
+      "payment_mode": "Cheque"
+    },
+    {
+      "donation_id": "MD05",
+      "donor_id": "D05",
+      "campaign_id": "C01",
+      "amount": 166050,
+      "date": "2026-05-07",
+      "payment_mode": "Cash"
+    },
+    {
+      "donation_id": "MD06",
+      "donor_id": "D06",
+      "campaign_id": "C01",
+      "amount": 185050,
+      "date": "2026-06-07",
+      "payment_mode": "UPI"
+    },
+    {
+      "donation_id": "MD07",
+      "donor_id": "D04",
+      "campaign_id": "C02",
+      "amount": 117550,
+      "date": "2026-01-07",
+      "payment_mode": "Cash"
+    },
+    {
+      "donation_id": "MD08",
+      "donor_id": "D05",
+      "campaign_id": "C02",
+      "amount": 136550,
+      "date": "2026-02-07",
+      "payment_mode": "UPI"
+    },
+    {
+      "donation_id": "MD09",
+      "donor_id": "D06",
+      "campaign_id": "C02",
+      "amount": 155550,
+      "date": "2026-03-07",
+      "payment_mode": "Bank Transfer"
+    },
+    {
+      "donation_id": "MD10",
+      "donor_id": "D07",
+      "campaign_id": "C02",
+      "amount": 174550,
+      "date": "2026-04-07",
+      "payment_mode": "Cheque"
+    },
+    {
+      "donation_id": "MD11",
+      "donor_id": "D08",
+      "campaign_id": "C02",
+      "amount": 193550,
+      "date": "2026-05-07",
+      "payment_mode": "Cash"
+    },
+    {
+      "donation_id": "MD12",
+      "donor_id": "D09",
+      "campaign_id": "C02",
+      "amount": 212550,
+      "date": "2026-06-07",
+      "payment_mode": "UPI"
+    },
+    {
+      "donation_id": "MD13",
+      "donor_id": "D07",
+      "campaign_id": "C03",
+      "amount": 145050,
+      "date": "2026-01-07",
+      "payment_mode": "Cash"
+    },
+    {
+      "donation_id": "MD14",
+      "donor_id": "D08",
+      "campaign_id": "C03",
+      "amount": 164050,
+      "date": "2026-02-07",
+      "payment_mode": "UPI"
+    },
+    {
+      "donation_id": "MD15",
+      "donor_id": "D09",
+      "campaign_id": "C03",
+      "amount": 183050,
+      "date": "2026-03-07",
+      "payment_mode": "Bank Transfer"
+    },
+    {
+      "donation_id": "MD16",
+      "donor_id": "D10",
+      "campaign_id": "C03",
+      "amount": 202050,
+      "date": "2026-04-07",
+      "payment_mode": "Cheque"
+    },
+    {
+      "donation_id": "MD17",
+      "donor_id": "D11",
+      "campaign_id": "C03",
+      "amount": 221050,
+      "date": "2026-05-07",
+      "payment_mode": "Cash"
+    },
+    {
+      "donation_id": "MD18",
+      "donor_id": "D12",
+      "campaign_id": "C03",
+      "amount": 240050,
+      "date": "2026-06-07",
+      "payment_mode": "UPI"
+    },
+    {
+      "donation_id": "MD19",
+      "donor_id": "D10",
+      "campaign_id": "C04",
+      "amount": 172550,
+      "date": "2026-01-07",
+      "payment_mode": "Cash"
+    },
+    {
+      "donation_id": "MD20",
+      "donor_id": "D11",
+      "campaign_id": "C04",
+      "amount": 191550,
+      "date": "2026-02-07",
+      "payment_mode": "UPI"
+    },
+    {
+      "donation_id": "MD21",
+      "donor_id": "D12",
+      "campaign_id": "C04",
+      "amount": 210550,
+      "date": "2026-03-07",
+      "payment_mode": "Bank Transfer"
+    },
+    {
+      "donation_id": "MD22",
+      "donor_id": "D13",
+      "campaign_id": "C04",
+      "amount": 229550,
+      "date": "2026-04-07",
+      "payment_mode": "Cheque"
+    },
+    {
+      "donation_id": "MD23",
+      "donor_id": "D14",
+      "campaign_id": "C04",
+      "amount": 248550,
+      "date": "2026-05-07",
+      "payment_mode": "Cash"
+    },
+    {
+      "donation_id": "MD24",
+      "donor_id": "D15",
+      "campaign_id": "C04",
+      "amount": 267550,
+      "date": "2026-06-07",
+      "payment_mode": "UPI"
+    },
+    {
+      "donation_id": "MD25",
+      "donor_id": "D13",
+      "campaign_id": "C05",
+      "amount": 200050,
+      "date": "2026-01-07",
+      "payment_mode": "Cash"
+    },
+    {
+      "donation_id": "MD26",
+      "donor_id": "D14",
+      "campaign_id": "C05",
+      "amount": 219050,
+      "date": "2026-02-07",
+      "payment_mode": "UPI"
+    },
+    {
+      "donation_id": "MD27",
+      "donor_id": "D15",
+      "campaign_id": "C05",
+      "amount": 238050,
+      "date": "2026-03-07",
+      "payment_mode": "Bank Transfer"
+    },
+    {
+      "donation_id": "MD28",
+      "donor_id": "D01",
+      "campaign_id": "C05",
+      "amount": 257050,
+      "date": "2026-04-07",
+      "payment_mode": "Cheque"
+    },
+    {
+      "donation_id": "MD29",
+      "donor_id": "D02",
+      "campaign_id": "C05",
+      "amount": 276050,
+      "date": "2026-05-07",
+      "payment_mode": "Cash"
+    },
+    {
+      "donation_id": "MD30",
+      "donor_id": "D03",
+      "campaign_id": "C05",
+      "amount": 295050,
+      "date": "2026-06-07",
+      "payment_mode": "UPI"
+    }
+  ],
+  "item_donations": [
+    {
+      "item_donation_id": "ID01",
+      "donor_id": "D05",
+      "campaign_id": "C01",
+      "item_category": "books",
+      "unit": "pieces",
+      "quantity": 20,
+      "date": "2026-01-05"
+    },
+    {
+      "item_donation_id": "ID02",
+      "donor_id": "D06",
+      "campaign_id": "C01",
+      "item_category": "books",
+      "unit": "pieces",
+      "quantity": 40,
+      "date": "2026-02-05"
+    },
+    {
+      "item_donation_id": "ID03",
+      "donor_id": "D07",
+      "campaign_id": "C01",
+      "item_category": "books",
+      "unit": "pieces",
+      "quantity": 60,
+      "date": "2026-03-05"
+    },
+    {
+      "item_donation_id": "ID04",
+      "donor_id": "D08",
+      "campaign_id": "C01",
+      "item_category": "books",
+      "unit": "pieces",
+      "quantity": 80,
+      "date": "2026-04-05"
+    },
+    {
+      "item_donation_id": "ID05",
+      "donor_id": "D08",
+      "campaign_id": "C02",
+      "item_category": "rice",
+      "unit": "grams",
+      "quantity": 4000,
+      "date": "2026-01-05"
+    },
+    {
+      "item_donation_id": "ID06",
+      "donor_id": "D09",
+      "campaign_id": "C02",
+      "item_category": "rice",
+      "unit": "grams",
+      "quantity": 8000,
+      "date": "2026-02-05"
+    },
+    {
+      "item_donation_id": "ID07",
+      "donor_id": "D10",
+      "campaign_id": "C02",
+      "item_category": "rice",
+      "unit": "grams",
+      "quantity": 12000,
+      "date": "2026-03-05"
+    },
+    {
+      "item_donation_id": "ID08",
+      "donor_id": "D11",
+      "campaign_id": "C02",
+      "item_category": "rice",
+      "unit": "grams",
+      "quantity": 16000,
+      "date": "2026-04-05"
+    },
+    {
+      "item_donation_id": "ID09",
+      "donor_id": "D11",
+      "campaign_id": "C03",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity": 8,
+      "date": "2026-01-05"
+    },
+    {
+      "item_donation_id": "ID10",
+      "donor_id": "D12",
+      "campaign_id": "C03",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity": 16,
+      "date": "2026-02-05"
+    },
+    {
+      "item_donation_id": "ID11",
+      "donor_id": "D13",
+      "campaign_id": "C03",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity": 24,
+      "date": "2026-03-05"
+    },
+    {
+      "item_donation_id": "ID12",
+      "donor_id": "D14",
+      "campaign_id": "C03",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity": 32,
+      "date": "2026-04-05"
+    },
+    {
+      "item_donation_id": "ID13",
+      "donor_id": "D14",
+      "campaign_id": "C04",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity": 14,
+      "date": "2026-01-05"
+    },
+    {
+      "item_donation_id": "ID14",
+      "donor_id": "D15",
+      "campaign_id": "C04",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity": 28,
+      "date": "2026-02-05"
+    },
+    {
+      "item_donation_id": "ID15",
+      "donor_id": "D01",
+      "campaign_id": "C04",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity": 42,
+      "date": "2026-03-05"
+    },
+    {
+      "item_donation_id": "ID16",
+      "donor_id": "D02",
+      "campaign_id": "C04",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity": 56,
+      "date": "2026-04-05"
+    },
+    {
+      "item_donation_id": "ID17",
+      "donor_id": "D02",
+      "campaign_id": "C05",
+      "item_category": "water",
+      "unit": "millilitres",
+      "quantity": 2500,
+      "date": "2026-01-05"
+    },
+    {
+      "item_donation_id": "ID18",
+      "donor_id": "D03",
+      "campaign_id": "C05",
+      "item_category": "water",
+      "unit": "millilitres",
+      "quantity": 5000,
+      "date": "2026-02-05"
+    },
+    {
+      "item_donation_id": "ID19",
+      "donor_id": "D04",
+      "campaign_id": "C05",
+      "item_category": "water",
+      "unit": "millilitres",
+      "quantity": 7500,
+      "date": "2026-03-05"
+    },
+    {
+      "item_donation_id": "ID20",
+      "donor_id": "D05",
+      "campaign_id": "C05",
+      "item_category": "water",
+      "unit": "millilitres",
+      "quantity": 10000,
+      "date": "2026-04-05"
+    }
+  ],
+  "beneficiary_requests": [
+    {
+      "request_id": "REQ01",
+      "beneficiary_id": "B01",
+      "campaign_id": "C01",
+      "item_category": "books",
+      "unit": "pieces",
+      "quantity_required": 40,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ02",
+      "beneficiary_id": "B02",
+      "campaign_id": "C01",
+      "item_category": "books",
+      "unit": "pieces",
+      "quantity_required": 100,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ03",
+      "beneficiary_id": "B01",
+      "campaign_id": "C01",
+      "item_category": "books",
+      "unit": "pieces",
+      "quantity_required": 80,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ04",
+      "beneficiary_id": "B03",
+      "campaign_id": "C02",
+      "item_category": "rice",
+      "unit": "grams",
+      "quantity_required": 8000,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ05",
+      "beneficiary_id": "B04",
+      "campaign_id": "C02",
+      "item_category": "rice",
+      "unit": "grams",
+      "quantity_required": 20000,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ06",
+      "beneficiary_id": "B03",
+      "campaign_id": "C02",
+      "item_category": "rice",
+      "unit": "grams",
+      "quantity_required": 16000,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ07",
+      "beneficiary_id": "B05",
+      "campaign_id": "C03",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity_required": 16,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ08",
+      "beneficiary_id": "B06",
+      "campaign_id": "C03",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity_required": 40,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ09",
+      "beneficiary_id": "B05",
+      "campaign_id": "C03",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity_required": 32,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ10",
+      "beneficiary_id": "B07",
+      "campaign_id": "C04",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity_required": 28,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ11",
+      "beneficiary_id": "B08",
+      "campaign_id": "C04",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity_required": 70,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ12",
+      "beneficiary_id": "B07",
+      "campaign_id": "C04",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "quantity_required": 56,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ13",
+      "beneficiary_id": "B09",
+      "campaign_id": "C05",
+      "item_category": "water",
+      "unit": "millilitres",
+      "quantity_required": 5000,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ14",
+      "beneficiary_id": "B10",
+      "campaign_id": "C05",
+      "item_category": "water",
+      "unit": "millilitres",
+      "quantity_required": 12500,
+      "request_date": "2026-03-15"
+    },
+    {
+      "request_id": "REQ15",
+      "beneficiary_id": "B09",
+      "campaign_id": "C05",
+      "item_category": "water",
+      "unit": "millilitres",
+      "quantity_required": 10000,
+      "request_date": "2026-03-15"
+    }
+  ],
+  "distributions": [
+    {
+      "distribution_id": "DST01",
+      "beneficiary_id": "B01",
+      "campaign_id": "C01",
+      "item_category": "books",
+      "unit": "pieces",
+      "request_id": "REQ01",
+      "quantity_distributed": 40,
+      "date": "2026-04-15",
+      "volunteer_id": "V01"
+    },
+    {
+      "distribution_id": "DST02",
+      "beneficiary_id": "B02",
+      "campaign_id": "C01",
+      "item_category": "books",
+      "unit": "pieces",
+      "request_id": "REQ02",
+      "quantity_distributed": 20,
+      "date": "2026-04-15",
+      "volunteer_id": "V01"
+    },
+    {
+      "distribution_id": "DST03",
+      "beneficiary_id": "B02",
+      "campaign_id": "C01",
+      "item_category": "books",
+      "unit": "pieces",
+      "request_id": "REQ02",
+      "quantity_distributed": 20,
+      "date": "2026-04-16",
+      "volunteer_id": "V02"
+    },
+    {
+      "distribution_id": "DST04",
+      "beneficiary_id": "B03",
+      "campaign_id": "C02",
+      "item_category": "rice",
+      "unit": "grams",
+      "request_id": "REQ04",
+      "quantity_distributed": 8000,
+      "date": "2026-04-15",
+      "volunteer_id": "V03"
+    },
+    {
+      "distribution_id": "DST05",
+      "beneficiary_id": "B04",
+      "campaign_id": "C02",
+      "item_category": "rice",
+      "unit": "grams",
+      "request_id": "REQ05",
+      "quantity_distributed": 4000,
+      "date": "2026-04-15",
+      "volunteer_id": "V03"
+    },
+    {
+      "distribution_id": "DST06",
+      "beneficiary_id": "B04",
+      "campaign_id": "C02",
+      "item_category": "rice",
+      "unit": "grams",
+      "request_id": "REQ05",
+      "quantity_distributed": 4000,
+      "date": "2026-04-16",
+      "volunteer_id": "V04"
+    },
+    {
+      "distribution_id": "DST07",
+      "beneficiary_id": "B05",
+      "campaign_id": "C03",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "request_id": "REQ07",
+      "quantity_distributed": 16,
+      "date": "2026-04-15",
+      "volunteer_id": "V05"
+    },
+    {
+      "distribution_id": "DST08",
+      "beneficiary_id": "B06",
+      "campaign_id": "C03",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "request_id": "REQ08",
+      "quantity_distributed": 8,
+      "date": "2026-04-15",
+      "volunteer_id": "V05"
+    },
+    {
+      "distribution_id": "DST09",
+      "beneficiary_id": "B06",
+      "campaign_id": "C03",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "request_id": "REQ08",
+      "quantity_distributed": 8,
+      "date": "2026-04-16",
+      "volunteer_id": "V06"
+    },
+    {
+      "distribution_id": "DST10",
+      "beneficiary_id": "B07",
+      "campaign_id": "C04",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "request_id": "REQ10",
+      "quantity_distributed": 28,
+      "date": "2026-04-15",
+      "volunteer_id": "V07"
+    },
+    {
+      "distribution_id": "DST11",
+      "beneficiary_id": "B08",
+      "campaign_id": "C04",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "request_id": "REQ11",
+      "quantity_distributed": 14,
+      "date": "2026-04-15",
+      "volunteer_id": "V07"
+    },
+    {
+      "distribution_id": "DST12",
+      "beneficiary_id": "B08",
+      "campaign_id": "C04",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "request_id": "REQ11",
+      "quantity_distributed": 14,
+      "date": "2026-04-16",
+      "volunteer_id": "V08"
+    },
+    {
+      "distribution_id": "DST13",
+      "beneficiary_id": "B09",
+      "campaign_id": "C05",
+      "item_category": "water",
+      "unit": "millilitres",
+      "request_id": "REQ13",
+      "quantity_distributed": 5000,
+      "date": "2026-04-15",
+      "volunteer_id": "V09"
+    },
+    {
+      "distribution_id": "DST14",
+      "beneficiary_id": "B10",
+      "campaign_id": "C05",
+      "item_category": "water",
+      "unit": "millilitres",
+      "request_id": "REQ14",
+      "quantity_distributed": 2500,
+      "date": "2026-04-15",
+      "volunteer_id": "V09"
+    },
+    {
+      "distribution_id": "DST15",
+      "beneficiary_id": "B10",
+      "campaign_id": "C05",
+      "item_category": "water",
+      "unit": "millilitres",
+      "request_id": "REQ14",
+      "quantity_distributed": 2500,
+      "date": "2026-04-16",
+      "volunteer_id": "V10"
+    }
+  ],
+  "volunteer_assignments": [
+    {
+      "assignment_id": "ASN01",
+      "volunteer_id": "V01",
+      "campaign_id": "C01",
+      "assignment_date": "2026-01-10"
+    },
+    {
+      "assignment_id": "ASN02",
+      "volunteer_id": "V02",
+      "campaign_id": "C01",
+      "assignment_date": "2026-01-10"
+    },
+    {
+      "assignment_id": "ASN03",
+      "volunteer_id": "V03",
+      "campaign_id": "C02",
+      "assignment_date": "2026-01-10"
+    },
+    {
+      "assignment_id": "ASN04",
+      "volunteer_id": "V04",
+      "campaign_id": "C02",
+      "assignment_date": "2026-01-10"
+    },
+    {
+      "assignment_id": "ASN05",
+      "volunteer_id": "V05",
+      "campaign_id": "C03",
+      "assignment_date": "2026-01-10"
+    },
+    {
+      "assignment_id": "ASN06",
+      "volunteer_id": "V06",
+      "campaign_id": "C03",
+      "assignment_date": "2026-01-10"
+    },
+    {
+      "assignment_id": "ASN07",
+      "volunteer_id": "V07",
+      "campaign_id": "C04",
+      "assignment_date": "2026-01-10"
+    },
+    {
+      "assignment_id": "ASN08",
+      "volunteer_id": "V08",
+      "campaign_id": "C04",
+      "assignment_date": "2026-01-10"
+    },
+    {
+      "assignment_id": "ASN09",
+      "volunteer_id": "V09",
+      "campaign_id": "C05",
+      "assignment_date": "2026-01-10"
+    },
+    {
+      "assignment_id": "ASN10",
+      "volunteer_id": "V10",
+      "campaign_id": "C05",
+      "assignment_date": "2026-01-10"
+    }
+  ],
+  "volunteer_hours": [
+    {
+      "activity_id": "ACT01",
+      "volunteer_id": "V01",
+      "campaign_id": "C01",
+      "date": "2026-02-12",
+      "hours_worked": 125
+    },
+    {
+      "activity_id": "ACT02",
+      "volunteer_id": "V01",
+      "campaign_id": "C01",
+      "date": "2026-04-12",
+      "hours_worked": 225
+    },
+    {
+      "activity_id": "ACT03",
+      "volunteer_id": "V02",
+      "campaign_id": "C01",
+      "date": "2026-03-12",
+      "hours_worked": 175
+    },
+    {
+      "activity_id": "ACT04",
+      "volunteer_id": "V02",
+      "campaign_id": "C01",
+      "date": "2026-05-12",
+      "hours_worked": 275
+    },
+    {
+      "activity_id": "ACT05",
+      "volunteer_id": "V03",
+      "campaign_id": "C02",
+      "date": "2026-02-12",
+      "hours_worked": 160
+    },
+    {
+      "activity_id": "ACT06",
+      "volunteer_id": "V03",
+      "campaign_id": "C02",
+      "date": "2026-04-12",
+      "hours_worked": 260
+    },
+    {
+      "activity_id": "ACT07",
+      "volunteer_id": "V04",
+      "campaign_id": "C02",
+      "date": "2026-03-12",
+      "hours_worked": 210
+    },
+    {
+      "activity_id": "ACT08",
+      "volunteer_id": "V04",
+      "campaign_id": "C02",
+      "date": "2026-05-12",
+      "hours_worked": 310
+    },
+    {
+      "activity_id": "ACT09",
+      "volunteer_id": "V05",
+      "campaign_id": "C03",
+      "date": "2026-02-12",
+      "hours_worked": 195
+    },
+    {
+      "activity_id": "ACT10",
+      "volunteer_id": "V05",
+      "campaign_id": "C03",
+      "date": "2026-04-12",
+      "hours_worked": 295
+    },
+    {
+      "activity_id": "ACT11",
+      "volunteer_id": "V06",
+      "campaign_id": "C03",
+      "date": "2026-03-12",
+      "hours_worked": 245
+    },
+    {
+      "activity_id": "ACT12",
+      "volunteer_id": "V06",
+      "campaign_id": "C03",
+      "date": "2026-05-12",
+      "hours_worked": 345
+    },
+    {
+      "activity_id": "ACT13",
+      "volunteer_id": "V07",
+      "campaign_id": "C04",
+      "date": "2026-02-12",
+      "hours_worked": 230
+    },
+    {
+      "activity_id": "ACT14",
+      "volunteer_id": "V07",
+      "campaign_id": "C04",
+      "date": "2026-04-12",
+      "hours_worked": 330
+    },
+    {
+      "activity_id": "ACT15",
+      "volunteer_id": "V08",
+      "campaign_id": "C04",
+      "date": "2026-03-12",
+      "hours_worked": 280
+    },
+    {
+      "activity_id": "ACT16",
+      "volunteer_id": "V08",
+      "campaign_id": "C04",
+      "date": "2026-05-12",
+      "hours_worked": 380
+    },
+    {
+      "activity_id": "ACT17",
+      "volunteer_id": "V09",
+      "campaign_id": "C05",
+      "date": "2026-02-12",
+      "hours_worked": 265
+    },
+    {
+      "activity_id": "ACT18",
+      "volunteer_id": "V09",
+      "campaign_id": "C05",
+      "date": "2026-04-12",
+      "hours_worked": 365
+    },
+    {
+      "activity_id": "ACT19",
+      "volunteer_id": "V10",
+      "campaign_id": "C05",
+      "date": "2026-03-12",
+      "hours_worked": 315
+    },
+    {
+      "activity_id": "ACT20",
+      "volunteer_id": "V10",
+      "campaign_id": "C05",
+      "date": "2026-05-12",
+      "hours_worked": 415
+    }
+  ],
+  "campaign_item_targets": [
+    {
+      "campaign_id": "C01",
+      "item_category": "books",
+      "unit": "pieces",
+      "target_quantity": 160
+    },
+    {
+      "campaign_id": "C02",
+      "item_category": "rice",
+      "unit": "grams",
+      "target_quantity": 48000
+    },
+    {
+      "campaign_id": "C03",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "target_quantity": 80
+    },
+    {
+      "campaign_id": "C04",
+      "item_category": "blankets",
+      "unit": "pieces",
+      "target_quantity": 196
+    },
+    {
+      "campaign_id": "C05",
+      "item_category": "water",
+      "unit": "millilitres",
+      "target_quantity": 15000
+    }
+  ]
+}

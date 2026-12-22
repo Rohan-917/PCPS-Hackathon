@@ -1,0 +1,6 @@
+campaign_id,campaign_name,objective,category,start_date,end_date,target_amount,status
+C01,Open Books Drive,Supply books to learning spaces,Education,2026-01-01,2026-12-31,650000,Active
+C02,Neighbourhood Pantry,Provide pantry staples for families,Food Support,2026-01-01,2026-12-31,1500000,Active
+C03,Warm Nights Collection,Collect blankets for shelter programmes,Clothing,2026-01-01,2026-12-31,900000,Active
+C04,Recovery Comfort Kits,Supply blankets to recovery centres,Healthcare Support,2026-01-01,2026-12-31,1900000,Completed
+C05,Emergency Water Supply,Support emergency hydration,Disaster Relief,2026-01-01,2026-12-31,0,Planned
